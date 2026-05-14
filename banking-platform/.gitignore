@@ -1,0 +1,108 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.iws
+*.ipr
+.gradle/
+.classpath
+.project
+.settings/
+bin/
+.env.local
+.env.*.local
+
+# Build artifacts
+build/
+out/
+dist/
+
+# Log files
+*.log
+logs/
+
+# Node (for frontend)
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+dist/
+.next/
+
+# Database
+*.db
+*.sqlite
+postgres_data/
+
+# Kafka
+kafka-logs/
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.properties.local
+
+# Coverage
+coverage/
+*.coverage
+.coverage
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS specific
+Thumbs.db
+.DS_Store
+.Spotlight-V100
+.Trashes
+._*
+
+# IDE specific
+.idea/vcs.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf.xml
+.idea/modules.xml
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# SonarQube
+.sonarqube/
+
+# Application specific
+application-*.yml
+!application-default.yml
+!application-docker.yml
+
+# Secrets
+secrets/
+*.pem
+*.key
+*.pfx
+
+# Misc
+.ruby-version
+.rvmrc
+docker-compose.override.yml
